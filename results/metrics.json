@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "max_iter": 70,
+  "data_sha256": "27bab8c5d3669f26ec08ebb50a0a78317542f29501156f2e2af6781fab4cd7e2",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.9.1"
+  },
+  "train_n": 34090,
+  "holdout_n": 8523,
+  "train_arm_counts": {
+    "control": 17045,
+    "treated": 17045
+  },
+  "train_rct_ate": 0.07574068641830448,
+  "train_crossfit_aipw": {
+    "ate": 0.07578751069465853,
+    "ci_low": 0.06847258230989095,
+    "ci_high": 0.0831024390794261
+  },
+  "holdout_aipw_ate": 0.07842979752706064,
+  "holdout_half_budget_recent_customer_gain": 0.007413553145532518,
+  "holdout_half_budget_model_minus_recent": {
+    "gain": -0.012384956835105076,
+    "ci_low": -0.02227693044300619,
+    "ci_high": -0.002492983227203961
+  },
+  "holdout_half_budget_policy_gain": {
+    "gain": -0.0049714036895725285,
+    "ci_low": -0.012392776314077146,
+    "ci_high": 0.0024499689349320886
+  }
+}

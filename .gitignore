@@ -1,0 +1,27 @@
+# Environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Raw data is downloaded with scripts.download_data
+data/raw/*
+!data/raw/.gitkeep
+
+# Commit only the curated real-data summaries and figures
+results/*
+!results/.gitkeep
+!results/metrics.json
+!results/policy_curve.csv
+!results/subgroups.csv
+!results/causal_diagnostics.png
+!results/diagnostics/
+results/diagnostics/*
+!results/diagnostics/oof_model_performance.csv
+!results/diagnostics/oof_calibration.csv
+!results/diagnostics/subgroup_contrasts.csv
+!results/diagnostics/oof_policy_curve.csv
+!results/diagnostics/training_diagnostics.png
